@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Farmer Ledger App</title>
+  <link rel="stylesheet" href="ledger.css">
+</head>
+<body>
+
+<h1>Farmer Grain Ledger</h1>
+
+<!-- Add Farmer -->
+<h2>Add Farmer</h2>
+<input type="text" id="farmerName" placeholder="Farmer Name">
+<input type="text" id="village" placeholder="Village">
+<input type="text" id="phone" placeholder="Phone">
+<button id="addFarmerBtn">Add Farmer</button>
+
+<hr>
+
+<!-- Add Entry -->
+<h2>Add Entry</h2>
+
+<select id="farmerSelect"></select>
+
+<input type="date" id="date">
+
+<select id="grain">
+  <option>Rice</option>
+  <option>Wheat</option>
+  <option>Maize</option>
+</select>
+
+<input type="number" id="quantity" placeholder="Quantity (kg)">
+<input type="number" id="price" placeholder="Price per kg">
+
+<select id="type">
+  <option value="purchase">Purchase</option>
+  <option value="payment">Payment</option>
+</select>
+
+<button id="addEntryBtn">Add Entry</button>
+
+<hr>
+
+<!-- Ledger Table -->
+<h2>Ledger</h2>
+
+<table border="1">
+  <thead>
+    <tr>
+      <th>Farmer</th>
+      <th>Date</th>
+      <th>Grain</th>
+      <th>Qty</th>
+      <th>Rate</th>
+      <th>Amount</th>
+      <th>Type</th>
+      <th>Balance</th>
+    </tr>
+  </thead>
+
+  <tbody id="ledgerBody"></tbody>
+</table>
+
+<script src="ledger.js"></script>
+
+</body>
+</html>
